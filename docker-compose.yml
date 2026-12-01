@@ -1,0 +1,6 @@
+services:
+  schoolmanagementsystem:
+    image: ${DOCKER_REGISTRY-}schoolmanagementsystem
+    build:
+      context: .
+      dockerfile: SchoolManagementSystem/Dockerfile
